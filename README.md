@@ -74,6 +74,10 @@ jobs:
 
 ## Caveats
 
+### Default GitHub runners
+
+When using the default github runners, available toolsets and sdks can [change](https://github.com/actions/runner-images?tab=readme-ov-file#software-and-image-support). This means that the `sdk` and `toolset` arguments are unreliable for the [GitHub-hosted runners](https://docs.github.com/actions/using-github-hosted-runners/about-github-hosted-runners/about-github-hosted-runners), so feel free to omit them.
+
 ### Name conflicts with `shell: bash`
 
 Using `shell: bash` in Actions may shadow some of the paths added by MSVC.
